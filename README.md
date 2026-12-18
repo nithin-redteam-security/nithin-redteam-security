@@ -1,31 +1,45 @@
-# >_ Nithin Adith S S
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img alt="NITHIN — Red Team specialist doing deep active recon and VAPT, Bengaluru, India" src="profile/cards/header-light.svg" width="100%"></picture>
+</p>
 
-### Red Team | Offensive Security Specialist
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img alt="About: red team recon and VAPT at ShieldByte, learning adversary emulation, shipped security labs and portfolio, started Bachelor of Cyber Security in 2023" src="profile/cards/about-light.svg" width="100%"></picture>
+</p>
 
-[+] Role        : Offensive Security / Red Team  
-[+] Company     : ShieldByte Infosec Pvt. Ltd.  
-[+] Focus       : Deep Active Reconnaissance + VAPT  
-[+] Location    : Bengaluru, India  
-[+] Education   : Bachelor of Cyber Security  
-[+] Mindset     : Think like an attacker. Defend like an owner.
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img alt="Stack: Kali Linux, Linux, Recon, VAPT, Ethical Hacking, Network Security, Cisco Packet Tracer, HTML, CSS, JavaScript, GitHub, Node.js" src="profile/cards/stack-light.svg" width="100%"></picture>
+</p>
 
-## What I Do
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img alt="GitHub stats: commits, pull requests, issues, stars and repositories" src="profile/cards/stats-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img alt="Most used languages" src="profile/cards/languages-light.svg" width="49%"></picture>
+</p>
 
-- Deep active reconnaissance and attack-surface mapping
-- Vulnerability Assessment and Penetration Testing (VAPT)
-- Web application and network security testing
-- Manual validation, proof-of-concept and remediation reporting
-- Adversary emulation and attacker-technique simulation
-- Hands-on security labs with Kali Linux
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img alt="Contribution graph with current and longest streak" src="profile/cards/streak-light.svg" width="100%"></picture>
+</p>
 
-## Arsenal
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img alt="Projects" src="profile/cards/projects-heading-light.svg" width="100%"></picture>
+</p>
 
-Kali Linux · Reconnaissance · VAPT · Ethical Hacking · Network Security Testing · Cisco Packet Tracer · Linux · HTML · CSS · JavaScript
+<p align="center">
+<a href="https://github.com/nithinadith2244/nitinhak"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img alt="nitinhak: Cybersecurity portfolio site, HTML" src="profile/cards/project-1-light.svg" width="49%"></picture></a>
+<a href="https://github.com/nithinadith2244/SEE-UR-DATA-SEA"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img alt="SEE-UR-DATA-SEA: JavaScript data project, JavaScript" src="profile/cards/project-2-light.svg" width="49%"></picture></a>
+</p>
 
-## Links
+<p align="center">
+<a href="https://github.com/nithinadith2244/handmade-boutique"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img alt="handmade-boutique: Handmade boutique website, HTML" src="profile/cards/project-3-light.svg" width="49%"></picture></a>
+<a href="https://github.com/nithinadith2244/Veera-foods-"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img alt="Veera-foods-: Veera Foods website, HTML" src="profile/cards/project-4-light.svg" width="49%"></picture></a>
+</p>
 
-- Portfolio: https://nithinadith2244.github.io/nitinhak/
-- LinkedIn: https://www.linkedin.com/in/nithin-adith-s-s-/
-- Instagram: @nithinadit
+<p align="center">
+<a href="https://www.instagram.com/nithinadit/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><img alt="Instagram" src="profile/cards/link-instagram-light.svg" width="23%"></picture></a>
+<a href="https://github.com/nithinadith2244"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img alt="GitHub" src="profile/cards/link-github-light.svg" width="23%"></picture></a>
+<a href="https://www.linkedin.com/in/nithin-adith-s-s-/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img alt="LinkedIn" src="profile/cards/link-linkedin-light.svg" width="23%"></picture></a>
+<a href="mailto:nithinadith2244@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img alt="Email" src="profile/cards/link-email-light.svg" width="23%"></picture></a>
+</p>
 
-> Authorised testing only. Break systems to make them stronger — never to harm.
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img alt="git push origin main — Everything up-to-date" src="profile/cards/footer-light.svg" width="100%"></picture>
+</p>
