@@ -24,18 +24,18 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/nithinadith2244/nitinhak"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img alt="nitinhak: Cybersecurity portfolio site, HTML" src="profile/cards/project-1-light.svg" width="49%"></picture></a>
-<a href="https://github.com/nithinadith2244/SEE-UR-DATA-SEA"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img alt="SEE-UR-DATA-SEA: JavaScript data project, JavaScript" src="profile/cards/project-2-light.svg" width="49%"></picture></a>
+<a href="https://github.com/nithin-redteam-security/nitinhak"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img alt="nitinhak: Cybersecurity portfolio site, HTML" src="profile/cards/project-1-light.svg" width="49%"></picture></a>
+<a href="https://github.com/nithin-redteam-security/SEE-UR-DATA-SEA"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img alt="SEE-UR-DATA-SEA: JavaScript data project, JavaScript" src="profile/cards/project-2-light.svg" width="49%"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/nithinadith2244/handmade-boutique"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img alt="handmade-boutique: Handmade boutique website, HTML" src="profile/cards/project-3-light.svg" width="49%"></picture></a>
-<a href="https://github.com/nithinadith2244/Veera-foods-"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img alt="Veera-foods-: Veera Foods website, HTML" src="profile/cards/project-4-light.svg" width="49%"></picture></a>
+<a href="https://github.com/nithin-redteam-security/handmade-boutique"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img alt="handmade-boutique: Handmade boutique website, HTML" src="profile/cards/project-3-light.svg" width="49%"></picture></a>
+<a href="https://github.com/nithin-redteam-security/Veera-foods-"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img alt="Veera-foods-: Veera Foods website, HTML" src="profile/cards/project-4-light.svg" width="49%"></picture></a>
 </p>
 
 <p align="center">
 <a href="https://www.instagram.com/nithinadit/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><img alt="Instagram" src="profile/cards/link-instagram-light.svg" width="23%"></picture></a>
-<a href="https://github.com/nithinadith2244"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img alt="GitHub" src="profile/cards/link-github-light.svg" width="23%"></picture></a>
+<a href="https://github.com/nithin-redteam-security"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img alt="GitHub" src="profile/cards/link-github-light.svg" width="23%"></picture></a>
 <a href="https://www.linkedin.com/in/nithin-adith-s-s-/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img alt="LinkedIn" src="profile/cards/link-linkedin-light.svg" width="23%"></picture></a>
 <a href="mailto:nithinadith2244@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img alt="Email" src="profile/cards/link-email-light.svg" width="23%"></picture></a>
 </p>
